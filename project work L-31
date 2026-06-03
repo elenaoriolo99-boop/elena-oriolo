@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sostenibilità - Bonifiche Ferraresi</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #2e7d32;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .download a {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #2e7d32;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bonifiche Ferraresi</h1>
+    <p>Impegno per la sostenibilità nel settore agricolo</p>
+</header>
+
+<nav>
+    <a href="#azienda">Azienda</a>
+    <a href="#sostenibilita">Sostenibilità</a>
+    <a href="#report">Report</a>
+</nav>
+
+<section id="azienda">
+    <h2>Chi siamo</h2>
+    <div class="card">
+        <p>
+            Bonifiche Ferraresi è una delle più grandi aziende agricole italiane.
+            Opera nel settore primario promuovendo pratiche agricole innovative
+            e sostenibili, con particolare attenzione alla qualità delle produzioni
+            e alla tutela del territorio.
+        </p>
+    </div>
+</section>
+
+<section id="sostenibilita">
+    <h2>Sostenibilità</h2>
+
+    <div class="card">
+        <h3>🌱 Ambiente</h3>
+        <p>
+            L'azienda adotta tecniche di agricoltura sostenibile per ridurre
+            l'impatto ambientale, ottimizzare l'uso dell'acqua e preservare
+            la biodiversità.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>👥 Sociale</h3>
+        <p>
+            Bonifiche Ferraresi garantisce condizioni di lavoro sicure,
+            valorizza le comunità locali e promuove una filiera trasparente
+            e responsabile.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💰 Economia</h3>
+        <p>
+            L'azienda investe in innovazione e sviluppo sostenibile,
+            migliorando l'efficienza produttiva e creando valore nel lungo periodo.
+        </p>
+    </div>
+</section>
+
+<section id="report">
+    <h2>Report di sostenibilità</h2>
+
+    <div class="card download">
+        <p>Bilancio di sostenibilità 2023</p>
+        <a href="#">Scarica PDF</a>
+    </div>
+
+    <div class="card download">
+        <p>Bilancio di sostenibilità 2022</p>
+        <a href="#">Scarica PDF</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>Fonti: sito ufficiale azienda</p>
+    <p>Project Work scolastico</p>
+</footer>
+
+</body>
+</html>
